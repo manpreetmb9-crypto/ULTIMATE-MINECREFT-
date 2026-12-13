@@ -1,0 +1,8 @@
+{
+  "name": "Ultimate Minecraft",
+  "description": "Complete 3D voxel sandbox survival game inspired by Minecraft with infinite terrain, 3 dimensions, crafting, mobs, bosses, redstone, and multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
